@@ -1,0 +1,18 @@
+# A-Team Electricians
+
+> Residential, commercial and emergency electrical work for North Las Vegas and the surrounding Las Vegas valley.
+
+## Guides
+- [Commercial Electrician in North Las Vegas: Fix It, Wait, or Replace It?](https://jgitlin01.github.io/a-team-electricians-north-las-vegas/commercial-electrician-in-north-las-vegas-fix-it-wait-or-rep.html): Something electrical in your shop, office or warehouse is acting up, and you're trying to decide what to do about it. Spend money now? Keep an eye…
+- [Emergency Electrician in North Las Vegas: What to Do When the Power Goes Wrong](https://jgitlin01.github.io/a-team-electricians-north-las-vegas/emergency-electrician-in-north-las-vegas-what-to-do-when-the.html): The lights just cut out, and there's a smell like hot plastic coming from somewhere near the panel. Or an outlet sparked and went dead. Or half the…
+- [Residential Electrician in North Las Vegas: Mistakes That Make Electrical Problems Worse](https://jgitlin01.github.io/a-team-electricians-north-las-vegas/residential-electrician-in-north-las-vegas-mistakes-that-mak.html): Most electrical calls we hear about start the same way. Something went wrong, someone tried a quick fix, and the quick fix made the job bigger. If…
+
+## About the business
+- [Services | A-Team Electricians](https://jgitlin01.github.io/a-team-electricians-north-las-vegas/services.html): Services offered by A-Team Electricians
+- [About | A-Team Electricians](https://jgitlin01.github.io/a-team-electricians-north-las-vegas/about.html): About A-Team Electricians
+- [FAQ | A-Team Electricians](https://jgitlin01.github.io/a-team-electricians-north-las-vegas/faq.html): Answers to common questions about A-Team Electricians
+- [Service Area | A-Team Electricians](https://jgitlin01.github.io/a-team-electricians-north-las-vegas/service-area.html): Where A-Team Electricians works
+- [Contact | A-Team Electricians](https://jgitlin01.github.io/a-team-electricians-north-las-vegas/contact.html): Contact A-Team Electricians
+
+## Optional
+- [Resources](https://jgitlin01.github.io/a-team-electricians-north-las-vegas/resources.html): documents, presentations, maps and data about the business
